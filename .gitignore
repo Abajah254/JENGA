@@ -1,0 +1,34 @@
+# Java/Maven
+target/
+*.class
+*.jar
+*.war
+*.ear
+*.iml
+*.log
+.mvn/
+dependency-reduced-pom.xml
+release.properties
+buildNumber.properties
+
+# Node
+node_modules/
+dist/
+.vite/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Uploaded files (keep if needed)
+# uploads/
